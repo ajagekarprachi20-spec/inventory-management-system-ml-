@@ -1,0 +1,1 @@
+The provided sales.csv covers seven calendar days (2022-03-01 to 2022-03-07). A validated 30-day demand forecast cannot be established from seven days. The app therefore uses a clearly labelled historical-average baseline until at least 35 days of genuine sales history are supplied and evaluated.

@@ -1,0 +1,8 @@
+{
+  "available_days": 7,
+  "minimum_days_required": 35,
+  "forecast_horizon_days": 30,
+  "target": "daily product units sold",
+  "model_ready": false,
+  "reason": "Only 7 calendar days of sales are available. At least 35 days are required before training and chronologically evaluating a 30-day demand model."
+}
